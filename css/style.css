@@ -393,18 +393,23 @@ header {
 
 .kas-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 22px;
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
 }
 
 .kas-card {
     background: rgba(0, 0, 0, 0.45);
     border: 2px solid var(--gold-primary);
     border-radius: 16px;
-    padding: 24px;
+    padding: 18px 24px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
     transition: transform 0.3s ease;
 }
@@ -416,26 +421,32 @@ header {
 .kas-card-header {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .kas-card-icon {
     font-size: 28px;
 }
 
+.kas-card-icon:empty {
+    display: none;
+}
+
 .kas-card-label {
     font-family: var(--font-heading);
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 800;
     color: var(--gold-primary);
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
 }
 
 .kas-card-value {
     font-family: var(--font-heading);
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 900;
+    line-height: 1.15;
 }
 
 .kas-pemasukan .kas-card-value {
@@ -449,14 +460,30 @@ header {
 }
 
 .kas-saldo {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 24px 36px;
     background: linear-gradient(135deg, rgba(140, 15, 15, 0.95), rgba(70, 5, 5, 0.95));
-    border-color: var(--gold-light);
-    box-shadow: var(--gold-glow);
+    border: 2.5px solid var(--gold-light);
+    border-radius: 20px;
+    box-shadow: 0 0 24px rgba(212, 175, 55, 0.45), 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.kas-saldo .kas-card-header {
+    margin-bottom: 10px;
+}
+
+.kas-saldo .kas-card-label {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: var(--gold-light);
 }
 
 .kas-saldo .kas-card-value {
+    font-size: 54px;
+    line-height: 1.1;
     color: var(--gold-light);
-    text-shadow: 0 0 15px rgba(255, 229, 143, 0.6);
+    text-shadow: 0 0 18px rgba(255, 229, 143, 0.65);
 }
 
 /* SINGLE INCOME CARD STYLING (PEMASUKAN PEKANAN) */
