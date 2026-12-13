@@ -64,8 +64,8 @@
       "type": "pemasukan_pekan",
       "title": "Laporan Pemasukkan Setiap Pekan",
       "subtitle": "Laporan Rekapitulasi Kas Masjid Merah Baiturrahman",
-      "pekan": "Pekan ke-4",
-      "bulan": "Oktober",
+      "pekan": "Pekan ke-1",
+      "bulan": "Desember",
       "tahun": "2026",
       "pemasukan": "Rp 8.050.000",
       "durationSec": 10
